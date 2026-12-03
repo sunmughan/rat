@@ -37,3 +37,11 @@
         <img src="https://img.shields.io/badge/EntySec-%20pwny-448eff.svg">
     </a>
 </p>
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
